@@ -132,7 +132,7 @@ Retail-Sales-Dashboard/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/ANKAN-22/Retail-Sales-Dashboard.git
+git clone https://github.com/smayank-build/Retail-Sales-Dashboard.git
 cd Retail-Sales-Dashboard
 ```
 
